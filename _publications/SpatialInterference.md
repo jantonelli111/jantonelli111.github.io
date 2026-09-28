@@ -2,7 +2,7 @@
 title: "A spatial interference approach to account for mobility in air pollution studies with multivariate continuous treatments"
 collection: publications
 permalink: /publication/SpatialInterference
-date: 2025-04-30
+date: 2026-07-10
 venue: 'Journal of the American Statistical Association, To appear'
 paperurl: 'https://arxiv.org/pdf/2305.14194.pdf'
 authors: Heejun Shin, Danielle Braun, Kezia Irene, Michelle Audirac, and Joseph Antonelli
