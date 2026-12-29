@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Joseph Antonelli"
 title_separator          : "-"
 name                     : &name "Joseph Antonelli"
-description              : &description "Associate Professor of Statistics at The University of Florida"
+description              : &description "Associate Professor of Biostatistics at The University of Oslo"
 url                      : https://jantonelli111.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "academicpages/academicpages.github.io"
@@ -81,7 +81,7 @@ analytics:
 author:
   name             : "Joseph Antonelli"
   avatar           : "headshots-110 copy.jpg"
-  bio              : "Associate Professor of Statistics at the University of Florida"
+  bio              : "Associate Professor of Biostatistics at the University of Oslo"
   location         : "Gainesville, FL"
   employer         :
   googlescholar    :
