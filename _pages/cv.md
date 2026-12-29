@@ -19,12 +19,16 @@ Education
 
 Work experience
 ======
-* 2015-2018: Postdoctoral Research Fellow
-  * Harvard University
+* 2027 - present: Associate Professor
+  * University of Oslo
+
+* 2025 - 2026: Associate Professor
+  * University of Florida
 
 * 2018 - 2025: Assistant Professor
   * University of Florida
+
+* 2015-2018: Postdoctoral Research Fellow
+  * Harvard University
  
-* 2025 - present: Associate Professor
-  * University of Florida
  
