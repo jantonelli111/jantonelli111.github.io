@@ -20,15 +20,15 @@ Education
 Work experience
 ======
 * 2027 - present: Associate Professor
-  * University of Oslo
+  * University of Oslo, Department of Biostatistics
 
 * 2025 - 2026: Associate Professor
-  * University of Florida
+  * University of Florida, Department of Statistics
 
 * 2018 - 2025: Assistant Professor
-  * University of Florida
+  * University of Florida, Department of Statistics
 
 * 2015-2018: Postdoctoral Research Fellow
-  * Harvard University
+  * Harvard University, Department of Biostatistics
  
  
